@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shreyan Raj </title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f2f5;
+            display: flex;
+            justify-content: center;
+            padding: 2rem;
+        }
+        .resume-container {
+            background-color: #ffffff;
+            border-radius: 0.75rem;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+            max-width: 8.5in;
+            width: 100%;
+            padding: 2rem;
+            box-sizing: border-box;
+        }
+        h1, h2, h3 {
+            color: #1a202c;
+            font-family: 'Calibri Light', 'Calibri', 'Inter', sans-serif;
+        }
+        .section-title {
+            border-bottom: 2px solid #e2e8f0;
+            padding-bottom: 0.5rem;
+            margin-bottom: 1rem;
+            font-weight: 600;
+            color: #2d3748;
+            font-family: 'Calibri Light', 'Calibri', 'Inter', sans-serif;
+        }
+        .bullet-point {
+            margin-bottom: 0.5rem;
+        }
+        .project-item {
+            margin-bottom: 1.5rem;
+        }
+        .project-title {
+            font-weight: 600;
+            color: #2d3748;
+        }
+        .project-date {
+            font-size: 0.875rem;
+            color: #4a5568;
+        }
+        @media print {
+            body {
+                background-color: #ffffff;
+                padding: 0;
+            }
+            .resume-container {
+                box-shadow: none;
+                border-radius: 0;
+                max-width: none;
+                width: 100%;
+                padding: 0.5in;
+            }
+            #sidebar, #downloadBtn {
+                display: none !important;
+            }
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body>
+    <!-- Sidebar Navigation -->
+    <nav id="sidebar" class="fixed left-4 top-1/2 -translate-y-1/2 bg-white shadow-lg rounded-lg p-4 z-50 hidden md:block">
+        <ul class="space-y-3">
+            <li><a href="#summary" class="sidebar-link text-blue-600 hover:underline">Summary</a></li>
+            <li><a href="#education" class="sidebar-link text-blue-600 hover:underline">Education</a></li>
+            <li><a href="#skills" class="sidebar-link text-blue-600 hover:underline">Skills</a></li>
+            <li><a href="#projects" class="sidebar-link text-blue-600 hover:underline">Projects</a></li>
+            <li><a href="#certifications" class="sidebar-link text-blue-600 hover:underline">Certifications</a></li>
+            <li><a href="#achievements" class="sidebar-link text-blue-600 hover:underline">Achievements</a></li>
+            <li><a href="#hobbies" class="sidebar-link text-blue-600 hover:underline">Hobbies</a></li>
+        </ul>
+    </nav>
+    <div class="resume-container relative">
+        <!-- Download Button -->
+        <button id="downloadBtn" class="absolute right-4 top-4 bg-blue-600 text-white px-4 py-2 rounded shadow hover:bg-blue-700 transition">Download as PDF</button>
+        <!-- Header Section -->
+        <header class="text-center mb-8">
+            <h1 class="text-4xl font-bold text-black mb-2">SHREYAN RAJ</h1>
+            <p class="text-gray-700">Patna, India 801503 | 9430695428 | jharman1318aug@gmail.com</p>
+            <div class="flex flex-wrap justify-center gap-x-4 text-gray-600 text-sm mt-2">
+                <a href="https://www.linkedin.com/in/shreyan-raj-704bba223/" target="_blank" class="text-blue-600 hover:underline">LinkidIn: SHREYAN RAJ</a>
+            </div>
+        </header>
+
+        <!-- Personal Summary -->
+        <section id="summary" class="mb-8 collapsible">
+            <h2 class="section-title text-xl cursor-pointer">PERSONAL SUMMARY</h2>
+            <div class="collapsible-content">
+                <p class="text-gray-700 leading-relaxed">
+                    Desktop and Technical Support Engineer with 2+ years of experience in Technical Support across enterprise client Genpact India PVT Ltd., deputed through Jeet Infotech. Skilled in Windows support, Active Directory, antivirus, networking, ticketing, backup/restore, LAN/WAN and IT asset management.
+                </p>
+            </div>
+        </section>
+
+        <!-- Education -->
+        <section id="education" class="mb-8 collapsible">
+            <h2 class="section-title text-xl cursor-pointer">EDUCATION</h2>
+            <div class="collapsible-content">
+                <div class="flex justify-between items-baseline mb-2">
+                    <h3 class="font-semibold text-lg text-gray-800">B. Tech Computer Science And Engineering</h3>
+                    <span class="text-gray-600 text-sm">05/2024</span>
+                </div>
+                <p class="text-gray-700">LNCT Groups, Bhopal</p>
+                <div class="flex justify-between items-baseline mt-4 mb-2">
+                    <h3 class="font-semibold text-lg text-gray-800">12th</h3>
+                    <span class="text-gray-600 text-sm">04/2020</span>
+                </div>
+                <p class="text-gray-700">ST. KAREN'S SECONDARY SCHOOL, PATNA</p>
+                <div class="flex justify-between items-baseline mt-4 mb-2">
+                    <h3 class="font-semibold text-lg text-gray-800">10th</h3>
+                    <span class="text-gray-600 text-sm">03/2018</span>
+                </div>
+                <p class="text-gray-700">ST. KAREN'S SECONDARY SCHOOL, PATNA</p>
+            </div>
+        </section>
+
+        <!-- Skills -->
+        <section id="skills" class="mb-8 collapsible">
+            <h2 class="section-title text-xl cursor-pointer">SKILLS</h2>
+            <div class="collapsible-content">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-4 text-gray-700">
+                    <div>
+                        <ul class="list-disc list-inside ml-4">
+                            <li class="bullet-point">MS Excel and PowerPoint</li>
+                            <li class="bullet-point">Team management</li>
+                            <li class="bullet-point">Communication skills</li>
+                            <li class="bullet-point">SQL</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <ul class="list-disc list-inside ml-4">
+                            <li class="bullet-point">Languages: C, C++</li>
+                            <li class="bullet-point">Web technologies: HTML, CSS, JavaScript</li>
+                            <li class="bullet-point">Concepts: object-oriented programming (OOP)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Work Experience -->
+        <section id="work" class="mb-8 collapsible">
+            <h2 class="section-title text-xl cursor-pointer">WORK EXPERIENCE</h2>
+            <div class="collapsible-content">
+                <div class="mb-4">
+                    <div class="flex justify-between items-baseline mb-1">
+                        <h3 class="font-semibold text-lg text-gray-800">Support Engineer</h3>
+                        <span class="text-gray-600 text-sm">08/2024 - Current</span>
+                    </div>
+                    <p class="text-gray-700">Genpact - Ahmedabad</p>
+                    <ul class="list-disc list-inside ml-4 mt-1 text-gray-700">
+                        <li class="bullet-point">Working as a  Support Engineer for Gpay process under escalation department. Also accountable for Auditing the Responce of the Chat Bot for Google</li>
+                    </ul>
+                </div>
+                <div>
+                    <div class="flex justify-between items-baseline mb-1">
+                        <h3 class="font-semibold text-lg text-gray-800">Jeet Infotech Pvt Ltd (Binary IT) | Bhopal 
+</h3>
+                        <span class="text-gray-600 text-sm">IT Support Engineer | Sep 2023 – Sep 2024</span>
+                    </div>
+                    <p class="text-gray-700">Government | Bhopal</p>
+                    <ul class="list-disc list-inside ml-4 mt-1 text-gray-700">
+                        <li class="bullet-point">Frontend</li>
+                        <li class="bullet-point">Achievements/tasks</li>
+                        <li class="bullet-point">Website design</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects -->
+        <section id="projects" class="mb-8 collapsible">
+            <h2 class="section-title text-xl cursor-pointer">PROJECTS</h2>
+            <div class="collapsible-content">
+                <div class="project-item">
+                    <h3 class="project-title">NETFLIX Clone (Web UI)</h3>
+                    <p class="project-date">May - June 2023</p>
+                    <ul class="list-disc list-inside ml-4 mt-1 text-gray-700">
+                        <li class="bullet-point">Created a responsive Netflix clone user interface using HTML and CSS, replicating the front page layout and design elements.</li>
+                        <li class="bullet-point">Demonstrated proficiency in front-end development, attention to detail in UI/UX replication, and ability to translate design concepts into code.</li>
+                    </ul>
+                </div>
+                <div class="project-item">
+                    <h3 class="project-title">Temperature Converter Webpage</h3>
+                    <p class="project-date">April 2023</p>
+                    <ul class="list-disc list-inside ml-4 mt-1 text-gray-700">
+                        <li class="bullet-point">Developed an interactive web application using HTML, CSS, and JavaScript that allows users to convert temperatures between Celsius and Fahrenheit dynamically.</li>
+                        <li class="bullet-point">Implemented JavaScript logic for real-time unit conversion, showcasing practical application of scripting skills and user interaction design.</li>
+                    </ul>
+                </div>
+                <div class="project-item">
+                    <h3 class="project-title">Personal Portfolio Webpage</h3>
+                    <p class="project-date">May 2023</p>
+                    <ul class="list-disc list-inside ml-4 mt-1 text-gray-700">
+                        <li class="bullet-point">Designed and developed a personal portfolio website using <b>Web Technology</b> to showcase academic projects, skills, and achievements.</li>
+                        <li class="bullet-point">Applied principles of responsive web design to ensure optimal viewing across various devices, demonstrating foundational web development practices.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications & Internships -->
+        <section id="certifications" class="mb-8 collapsible">
+            <h2 class="section-title text-xl cursor-pointer">CERTIFICATIONS & INTERNSHIPS</h2>
+            <div class="collapsible-content">
+                <ul class="list-disc list-inside ml-4 text-gray-700">
+                    <li class="bullet-point">Salesforce Trailhead</li>
+                    <li class="bullet-point">CISCO Cyber Security Certification</li>
+                    <li class="bullet-point">Oasis INFOByte Web Development Internship</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Achievements & Extracurricular Activities -->
+        <section id="achievements" class="mb-8 collapsible">
+            <h2 class="section-title text-xl cursor-pointer">ACHIEVEMENTS & EXTRACURRICULAR ACTIVITIES</h2>
+            <div class="collapsible-content">
+                <ul class="list-disc list-inside ml-4 text-gray-700">
+                    <li class="bullet-point">Mentored junior students in programming concepts and web development, fostering their skill enhancement and problem-solving abilities.</li>
+                    <li class="bullet-point">Participated in various seminars related to technology and environmental issues, demonstrating a commitment to continuous learning and awareness.</li>
+                    <li class="bullet-point">Achieved 3rd rank in School Olympiad, highlighting strong analytical and problem-solving capabilities.</li>
+                    <li class="bullet-point">Secured 3rd rank in Inter-School Speech Competition and Runner-Up in Inter-Speech Competition, showcasing strong public speaking and communication skills.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- Hobbies & Interests -->
+        <section id="hobbies" class="collapsible">
+            <h2 class="section-title text-xl cursor-pointer">HOBBIES & INTERESTS</h2>
+            <div class="collapsible-content">
+                <ul class="list-disc list-inside ml-4 text-gray-700">
+                    <li class="bullet-point">Cricket</li>
+                    <li class="bullet-point">Traveling</li>
+                    <li class="bullet-point">Fitness</li>
+                    <li class="bullet-point">Developing New Skills</li>
+                </ul>
+            </div>
+        </section>
+    </div>
+    <script>
+        // Collapsible sections
+        document.querySelectorAll('.collapsible .section-title').forEach(title => {
+            title.addEventListener('click', () => {
+                const content = title.nextElementSibling;
+                content.classList.toggle('hidden');
+                title.classList.remove('text-blue-600');
+                title.classList.toggle('text-orange-500');
+            });
+        });
+        // Initially collapse all except the first
+        document.querySelectorAll('.collapsible .collapsible-content').forEach((el, idx) => {
+            if(idx !== 0) el.classList.add('hidden');
+        });
+        // Sidebar highlight on scroll
+        const sections = document.querySelectorAll('section[id]');
+        const navLinks = document.querySelectorAll('.sidebar-link');
+        window.addEventListener('scroll', () => {
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop - 80;
+                if (pageYOffset >= sectionTop) {
+                    current = section.getAttribute('id');
+                }
+            });
+            navLinks.forEach(link => {
+                link.classList.remove('font-bold');
+                if (link.getAttribute('href') === '#' + current) {
+                    link.classList.add('font-bold');
+                }
+            });
+        });
+        // Download as PDF
+        document.getElementById('downloadBtn').addEventListener('click', function() {
+            window.print();
+        });
+    </script>
+</body>
+</html>
